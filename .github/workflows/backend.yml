@@ -1,0 +1,37 @@
+name: Deploy FastAPI Backend
+
+on:
+  push:
+    branches:
+      - master # Adjust this to your default branch name
+
+jobs:
+  build-and-test:
+    name: Build and Test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11' # Or your desired Python version
+
+      - name: Install backend dependencies
+        run: pip install -r backend/requirements.txt
+        working-directory: ./backend
+
+      - name: Run tests
+        run: echo "No tests defined yet." # Placeholder for actual test command
+        working-directory: ./backend
+
+      # Add steps for Docker build and deployment if applicable
+      # - name: Build Docker image
+      #   uses: docker/build-push-action@v5
+      #   with:
+      #     context: ./backend
+      #     push: false # Set to true to push to a registry
+      #     tags: your-docker-repo/your-backend-image:latest
+      #
+      # - name: Deploy to Cloud Platform
+      #   run: echo "Deployment steps go here"

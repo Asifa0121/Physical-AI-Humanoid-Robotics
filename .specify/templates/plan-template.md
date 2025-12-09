@@ -29,9 +29,12 @@
 
 ## Constitution Check
 
-*GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
-
-[Gates determined based on constitution file]
+*   **Mission Alignment**: Does this feature align with the project's core mission to create an AI-native technical textbook on Physical AI & Humanoid Robotics?
+*   **Vision Alignment**: Does this feature support the vision of empowering learners to master embodied AI and robotics?
+*   **Core Deliverables**: Does this feature contribute to the core deliverables (textbook, RAG chatbot, deployment, etc.)?
+*   **Adherence to Constraints**: Does this feature adhere to all project constraints (AI-generated content, executable code, etc.)?
+*   **Tone and Style**: Does the output of this feature match the required tone and style (expert-level, practical, engineering-focused)?
+*   **Audience Appropriateness**: Is this feature appropriate for the target audience (students, engineers, AI developers)?
 
 ## Project Structure
 
